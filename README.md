@@ -1,4 +1,4 @@
-Initial Setup:
+**Initial Setup**
 1) Launch Kali Linux VM on the Cyber Range
 2) Launch a terminal and change directory to your working directory (ex: Desktop)
 3) In the terminal, run the following:
@@ -9,7 +9,7 @@ Initial Setup:
 5) In the terminal, execute the Python program
    python3 vulnerablesite.py
 
-Demo
+**Demo**
 1) In Firefox, navigate to the demo site
    http://127.0.0.1:5000
 2) Create a New Account (do not use real credentials!) Be sure to remember the username/password to login.
@@ -26,7 +26,7 @@ Demo
 13) Click the refresh button on the FireFox window.
 14) You should now be logged into the account that was created earlier without supplying any credentials.
 
-Reset
+**Reset**
 When you shut down the VM it will automatically remove all data. So one option to start from scratch is to just shut down the VM and then restart this activity from the beginning. However, if you simply want to clear out the current list of credentials you can do the following:
 1) Terminate the python program
    A) Use Ctrl+C in the console to stop it
