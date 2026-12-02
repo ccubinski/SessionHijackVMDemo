@@ -26,7 +26,7 @@
 13) Click the refresh button on the FireFox window.
 14) You should now be logged into the account that was created earlier without supplying any credentials.
 
-**Reset**
+**Reset** <br>
 When you shut down the VM it will automatically remove all data. So one option to start from scratch is to just shut down the VM and then restart this activity from the beginning. However, if you simply want to clear out the current list of credentials you can do the following:
 1) Terminate the python program by using Ctrl+C in the console to stop it
 2) Run the following in the terminal: <br>
