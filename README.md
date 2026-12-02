@@ -31,7 +31,7 @@ When you shut down the VM it will automatically remove all data. So one option t
 1) Terminate the python program by using Ctrl+C in the console to stop it
 2) Run the following in the terminal: <br>
    A) sudo apt install sqlite3 <br>
-   B) sqlite3 users.db "DELETE FROM users; DELETE FROM sqlite_sequence WHERE name='users'; VACUUM;"   <br>
+   B) sqlite3 users.db "DELETE FROM users; DELETE FROM sqlite_sequence WHERE name='users'; VACUUM;" <br>
 4) Re-execute the python program in the termimal <br>
    python3 vulnerablesite.py
 
