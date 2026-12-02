@@ -4,9 +4,9 @@
 3) In the terminal, run the following: <br>
    A) sudo apt update <br>
    B) sudo apt install python3-pip <br>
-4) In the terminal, retrieve this repo and change directory into it
-   git clone https://github.com/ccubinski/SessionHijackVMDemo.git
-5) In the terminal, execute the Python program
+4) In the terminal, retrieve this repo and change directory into it <br>
+   git clone https://github.com/ccubinski/SessionHijackVMDemo.git <br>
+5) In the terminal, execute the Python program <br>
    python3 vulnerablesite.py
 
 **Demo**
