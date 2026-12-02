@@ -28,8 +28,7 @@
 
 **Reset**
 When you shut down the VM it will automatically remove all data. So one option to start from scratch is to just shut down the VM and then restart this activity from the beginning. However, if you simply want to clear out the current list of credentials you can do the following:
-1) Terminate the python program <br>
-   A) Use Ctrl+C in the console to stop it <br>
+1) Terminate the python program by using Ctrl+C in the console to stop it
 2) Run the following in the terminal: <br>
    A) sudo apt install sqlite3 <br>
    B) sqlite3 users.db "DELETE FROM users; DELETE FROM sqlite_sequence WHERE name='users'; VACUUM;"   <br>
