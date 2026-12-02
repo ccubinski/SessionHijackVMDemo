@@ -1,6 +1,6 @@
 **Initial Setup**
 1) Launch Kali Linux VM on the Cyber Range
-2) Launch a terminal and change directory to your working directory (ex: Desktop)
+2) Launch a terminal and change the directory to your working directory (ex: Desktop)
 3) In the terminal, run the following: <br>
    A) sudo apt update <br>
    B) sudo apt install python3-pip <br>
