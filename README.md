@@ -14,7 +14,7 @@
    http://127.0.0.1:5000
 2) Create a New Account (do not use real credentials!) Be sure to remember the username/password to login.
 3) Login using the credentials
-4) Press the F12 key to open Dev Tools
+4) Press the F12 key to open Dev Tools <br>
 
 --Updated Directions-- <br>
 5) Go to the console tab in Firefox.
