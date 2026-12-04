@@ -16,7 +16,7 @@
 3) Login using the credentials
 4) Press the F12 key to open Dev Tools
 
---Updated Directions--
+--Updated Directions-- <br>
 5) Go to the console tab in Firefox.
 6) Run the following:
    document.cookie
