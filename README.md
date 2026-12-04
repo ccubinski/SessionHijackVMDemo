@@ -15,8 +15,14 @@
 2) Create a New Account (do not use real credentials!) Be sure to remember the username/password to login.
 3) Login using the credentials
 4) Press the F12 key to open Dev Tools
-5) Navigate to the Storage Tab. Select Cookies followed by http://127.0.0.1:5000
-6) Copy the value under the column header "Value" and save it to be used in a later step.
+
+--Updated Directions--
+5) Go to the console tab in Firefox.
+6) Run the following:
+   document.cookie
+
+   Copy this ID down to be used later.
+
 7) Open a separate FireFox window (must be private/incognito) and navigate back to the website.
 8) Note that no user is currently logged in when you arrive at the site.
 9) Press the F12 key to open Dev Tools, followed by Storage, then cookies.
