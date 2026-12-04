@@ -17,8 +17,8 @@
 4) Press the F12 key to open Dev Tools <br>
 
 --Updated Directions-- <br>
-5) Go to the console tab in Firefox.
-6) Run the following:
+5) Go to the console tab in Firefox. <br>
+6) Run the following: <br>
    document.cookie
 
    Copy this ID down to be used later.
