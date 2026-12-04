@@ -17,7 +17,7 @@
 4) Press the F12 key to open Dev Tools <br>
 5) Go to the console tab in Firefox. <br>
 6) Run the following: <br>
-   document.cookie
+   document.cookie <br>
    Copy this ID down to be used later.
 7) Open a separate FireFox window (must be private/incognito) and navigate back to the website.
 8) Note that no user is currently logged in when you arrive at the site.
